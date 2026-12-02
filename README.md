@@ -3,7 +3,7 @@
 
 ## 🗺️ Overview
 
-This Code Difference Comparison App is a local only HTML webpage/app designed to open two different code files side-by-side for a direct comparison. It can open and analyse files that are stored locally on your computer to find and highlight any line-by-line differences using the Myers diff algorithm.
+This Code Difference Comparison App is a local only HTML webpage/app designed to open two different code files side-by-side for a direct comparison. It can open and analyse files that are stored locally on your computer to find and highlight any line-by-line differences using the Myers [diff](https://en.wikipedia.org/wiki/Diff) algorithm.
 
 The app is written in HTML, Javascript, and CSS making it easy to open and use on a local offline computer with only a web browser. No additional configuration, third-party software, packages, libraries, or installation is required in order to use it.
 
@@ -12,7 +12,7 @@ It has been designed and tested primarily for the Windows operating system only.
 
 ## 🌟 Features
 
-- File comparison using the Myers [diff](https://en.wikipedia.org/wiki/Diff) algorithm
+- File comparison using the Myers diff algorithm
 - Code highlighting
 - Difference counts
 - Previous/Next buttons for skipping to next code difference
