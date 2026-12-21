@@ -7,7 +7,8 @@ This Code Difference Comparison App is a local only HTML webpage/app designed to
 
 The app is written in HTML, Javascript, and CSS making it easy to open and use on a local offline computer with only a web browser. No additional configuration, third-party software, packages, libraries, or installation is required in order to use it.
 
-It has been designed and tested primarily for the Windows operating system only. Usage with other operating systems has not been tested or verified.
+> [!NOTE]
+> It has been designed and tested primarily for the Windows operating system only. Usage with other operating systems has not been tested or verified.
 
 
 ## 🌟 Features
@@ -55,4 +56,5 @@ It has been designed and tested primarily for the Windows operating system only.
 
 ## ⚠️ Disclaimer
 
-This application and project was developed with AI assistance. The software is provided "as is" without any warranty. DDITTech is not responsible for any errors, damages, or misuse resulting from the use of this application.
+> [!WARNING]
+> This application and project was developed with AI assistance. The software is provided "as is" without any warranty. DDITTech is not responsible for any errors, damages, or misuse resulting from the use of this application.
